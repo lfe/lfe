@@ -1,7 +1,7 @@
 ---
 project: project100-native-unicode
 title: Native Unicode support in LFE
-version: "1.2"
+version: "1.3"
 date: 2026-11-29
 status: planned
 depends-on: []
@@ -36,7 +36,8 @@ was filed on 29 November 2026 with Duncan's explicit authorization. The
 [local authoring copy](issues/01-epic-native-unicode.md) retains the exact public
 body and filing metadata. The reproduction/source references and public plan
 link were checked before filing; GitHub's title, body and labels were read back
-and matched the approved copy. Implementation remains held.
+and matched the approved copy. Implementation remains held pending Robert's
+response to the epic. The next action is to discuss his feedback with Duncan.
 
 The source checkout is clean at the baseline above. Planning reuses the existing
 orphan `planning` worktree; Project099's website work remains separate. There is
@@ -204,3 +205,6 @@ keep every ledger obligation or record an explicitly approved disposition.
   reproduction, source-reference, duplicate and public-plan checks. GitHub
   read-back matched the approved body exactly. Recorded the issue link and
   filing state; implementation and further remote actions remain held.
+- **v1.3 — 2026-11-29:** Duncan authorized pushing the planning updates.
+  Explicitly recorded the implementation hold pending Robert's response to
+  issue #529; no implementation assignment or source change is authorized.

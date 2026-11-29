@@ -35,3 +35,6 @@
   now https://github.com/lfe/lfe/issues/529, with `epic`/`enhancement` labels and
   verified public-body read-back. That authorization does not lift the
   implementation hold or authorize subsequent remote comments or planning pushes.
+- Duncan subsequently authorized pushing the planning updates on 29 November
+  2026. Implementation remains held pending Robert's response to issue #529;
+  the next step is to discuss that feedback with Duncan, not start source work.
