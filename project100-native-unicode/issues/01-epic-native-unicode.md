@@ -94,6 +94,8 @@ notes, with the practical benefit of each:
    That gives library authors predictable data loading without inventing their
    own encoding detection. We'd need to agree the declaration/option interfaces,
    precedence and BOM handling, and document migration for existing files.
+   We can look to the wider BEAM ecosystem for good ideas and evolving
+   convention.
 
 2. **Consistent readers: preserve the same text through different entry points.**
 
@@ -150,7 +152,7 @@ notes, with the practical benefit of each:
 
 ## Tentative project plan
 
-I want to structure this work so that:
+I'd like to structure this work so that:
 
 1. I can make regular, meaningful, self-contained and easy-to-review contributions
    that move the effort forward with each commit. I don't want this to drag on
@@ -178,9 +180,12 @@ With that in mind, here's the current high-level breakdown:
 
 Each arc would contain multiple PRs, each aiming to deliver a valuable, atomic
 improvement to LFE on the critical path to consistent Unicode support. Later
-PRs could build on already merged work; they shouldn't require a pending stack
-of changes to land together. Relevant tests and documentation would accompany
-each PR.
+PRs would then do the usual of building upon already merged work; (without the
+circus of a pending stack of changes/PRs that all have to land together). Relevant
+tests and documentation would accompany each PR.
+
+I suspect this is a significant enough change that it would be part of an LFE 3.0
+release ...
 
 The working detail is collected in
 [Project100 — Native Unicode Support](https://github.com/lfe/lfe/blob/planning/project100-native-unicode/project-plan.md).
