@@ -31,3 +31,7 @@
   project's `issues/NN-<kind>-<slug>.md` convention. Keep the blockquote operator
   header above the `---` tracker paste boundary. Drafting does not authorize
   filing, pushing planning, assigning labels or publishing comments.
+- Duncan explicitly authorized filing this epic on 29 November 2026. It is
+  now https://github.com/lfe/lfe/issues/529, with `epic`/`enhancement` labels and
+  verified public-body read-back. That authorization does not lift the
+  implementation hold or authorize subsequent remote comments or planning pushes.

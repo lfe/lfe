@@ -1,17 +1,18 @@
-> **DRAFT — local only; not published.**
-> Title suggestion: **Native Unicode support: consistent UTF-8 defaults and explicit Latin-1 compatibility**
+> **FILED — [lfe/lfe#529](https://github.com/lfe/lfe/issues/529).**
+> Title: **Native Unicode support: consistent UTF-8 defaults and explicit Latin-1 compatibility**
 >
-> Suggested issue type: epic; suggested label: `enhancement` if appropriate.
-> Source references are pinned to `develop` at
-> `0aa820e93bb592a821fe0a50b1db7e8926e56b30`.
-> The reproduction was checked on OTP 28 using the current LFE reader/evaluator.
+> Applied labels: `epic`, `enhancement`. Created on 29 November 2026 with
+> Duncan's explicit authorization; the published title, body and labels were
+> read back and verified against the approved local copy at `614b60f`.
+> Source references remain pinned to `develop` at
+> `0aa820e93bb592a821fe0a50b1db7e8926e56b30`; the reproduction and formatter
+> example were rechecked on OTP 28 immediately before filing.
 >
-> **Before filing:** The Project100 GitHub link in the body is the intended URL,
-> not a currently published plan. The remote `planning` branch is still at
-> `e0015b2a026d0b7fd01e0b626ad81ec82f9ee998`; separately authorize any planning
-> push, verify the link, and recheck the reproduction/source baseline before filing.
+> The Project100 GitHub plan link was verified live on the pushed `planning`
+> branch at `614b60f3d092b32ff9919548a4551aed7e8f5a5b`.
 > Local plan: [project-plan.md](../project-plan.md).
-> Paste only the body below the separator into the tracker.
+> The body below the separator is the exact published issue body. Filing did
+> not authorize implementation, additional remote comments or a planning push.
 
 ---
 

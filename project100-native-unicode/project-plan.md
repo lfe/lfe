@@ -1,12 +1,13 @@
 ---
 project: project100-native-unicode
 title: Native Unicode support in LFE
-version: "1.1"
+version: "1.2"
 date: 2026-11-29
 status: planned
 depends-on: []
 blocks: []
 related:
+  - https://github.com/lfe/lfe/issues/529
   - project099-site-ia
   - /Users/oubiwann/lab/lfe/rebar3_lfe/.worktrees/planning/project03-release-quality
 workflow: two-contributor
@@ -30,10 +31,12 @@ this plan on 29 November 2026. Implementation remains held. The detailed interfa
 and compatibility proposals below have not been separately approved. No source
 changes, new tests, implementation assignment, or acceptance claim are made here.
 
-The [local epic ticket draft](issues/01-epic-native-unicode.md) explains the
-save/reload reproduction and proposed work for Robert. It is unpublished. Its
-intended GitHub project-plan link must be verified after a separately authorized
-planning-branch push, before filing the ticket.
+The [epic tracking issue, lfe/lfe#529](https://github.com/lfe/lfe/issues/529),
+was filed on 29 November 2026 with Duncan's explicit authorization. The
+[local authoring copy](issues/01-epic-native-unicode.md) retains the exact public
+body and filing metadata. The reproduction/source references and public plan
+link were checked before filing; GitHub's title, body and labels were read back
+and matched the approved copy. Implementation remains held.
 
 The source checkout is clean at the baseline above. Planning reuses the existing
 orphan `planning` worktree; Project099's website work remains separate. There is
@@ -197,3 +200,7 @@ keep every ledger obligation or record an explicitly approved disposition.
   following Project099. Added the unpublished epic draft and clarified useful,
   independently reviewable PRs with tightly bounded scope. Implementation and
   all remote actions remain held; the intended GitHub plan URL is not yet live.
+- **v1.2 — 2026-11-29:** Filed the approved epic as lfe/lfe#529 after fresh
+  reproduction, source-reference, duplicate and public-plan checks. GitHub
+  read-back matched the approved body exactly. Recorded the issue link and
+  filing state; implementation and further remote actions remain held.
