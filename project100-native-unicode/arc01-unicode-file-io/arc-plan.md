@@ -1,7 +1,7 @@
 ---
 arc: arc01-unicode-file-io
-project: project01-native-unicode
-version: "1.0"
+project: project100-native-unicode
+version: "1.1"
 date: 2026-11-29
 status: planned
 implementation-authorized: false
@@ -145,3 +145,6 @@ policy/API changes to the project, and retain separate independent verification.
 - **v1.0 — 2026-11-29:** Planning-only file-I/O arc and shared encoding contract;
   two useful increments, first-slice draft, explicit interface decisions and
   composition obligations. No implementation opened.
+- **v1.1 — 2026-11-29:** Updated the owning project identity to Project100
+  at Duncan's direction; scope, open ledger obligations and implementation hold
+  are unchanged.

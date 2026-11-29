@@ -1,7 +1,7 @@
 ---
-project: project01-native-unicode
+project: project100-native-unicode
 title: Native Unicode support in LFE
-version: "1.0"
+version: "1.1"
 date: 2026-11-29
 status: planned
 depends-on: []
@@ -17,7 +17,7 @@ source-branch: develop
 source-baseline: 0aa820e93bb592a821fe0a50b1db7e8926e56b30
 ---
 
-# Project 01 — Native Unicode support
+# Project 100 — Native Unicode support
 
 ## Purpose and current state
 
@@ -29,6 +29,11 @@ Duncan approved **UTF-8 by default, explicit Latin-1 compatibility** and request
 this plan on 29 November 2026. Implementation remains held. The detailed interface
 and compatibility proposals below have not been separately approved. No source
 changes, new tests, implementation assignment, or acceptance claim are made here.
+
+The [local epic ticket draft](issues/01-epic-native-unicode.md) explains the
+save/reload reproduction and proposed work for Robert. It is unpublished. Its
+intended GitHub project-plan link must be verified after a separately authorized
+planning-branch push, before filing the ticket.
 
 The source checkout is clean at the baseline above. Planning reuses the existing
 orphan `planning` worktree; Project099's website work remains separate. There is
@@ -64,6 +69,13 @@ Latin-1 route, stable return shapes and actionable decoding errors. It ships in
 `src/lfe_io.erl` and the necessary shared policy code, with tests in `test/` and
 public guidance in `doc/src/lfe_io.3.md`. It needs no script, website or plugin
 rewrite to be useful. Later increments complete output and toolchain coverage.
+
+Delivery should proceed through useful, self-contained PRs that each make sense
+as a contribution to LFE. Later PRs may build on already merged work; avoid a
+long pending PR chain that must be reviewed and merged as one batch. Every PR
+should advance the promised Unicode capability, with its own relevant tests and
+documentation. Keep scope limited to that experience; unrelated cleanups and new
+text-processing features need a separate proposal.
 
 The intended integration destination is LFE `develop`, after independent review
 and separately authorized integration. A candidate branch alone does not fulfill
@@ -181,3 +193,7 @@ keep every ledger obligation or record an explicitly approved disposition.
   UTF-8-default/explicit-Latin-1 direction. Reused the canonical orphan planning
   worktree, separated language work from Project099, detailed the first arc and
   first slice draft, and retained implementation/review gates.
+- **v1.1 — 2026-11-29:** Renumbered to Project100 at Duncan's direction,
+  following Project099. Added the unpublished epic draft and clarified useful,
+  independently reviewable PRs with tightly bounded scope. Implementation and
+  all remote actions remain held; the intended GitHub plan URL is not yet live.

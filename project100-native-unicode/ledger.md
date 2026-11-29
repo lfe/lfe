@@ -1,4 +1,4 @@
-# Project 01 ledger
+# Project 100 ledger
 
 Status: all rows open; planning establishes future obligations, not delivery.
 Evidence is empty until checks actually occur. `done` requires independent

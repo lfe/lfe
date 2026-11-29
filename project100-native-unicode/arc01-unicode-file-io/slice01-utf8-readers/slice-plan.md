@@ -1,8 +1,8 @@
 ---
 slice: slice01-utf8-readers
 arc: arc01-unicode-file-io
-project: project01-native-unicode
-version: "1.0"
+project: project100-native-unicode
+version: "1.1"
 date: 2026-11-29
 status: planned-draft
 implementation-authorized: false
@@ -129,3 +129,6 @@ No closing, verification or retrospective record is pre-created.
 
 - **v1.0 — 2026-11-29:** Planning-only first increment with explicit design
   dependencies and observable acceptance rows; implementation held by Duncan.
+- **v1.1 — 2026-11-29:** Updated the owning project identity to Project100
+  at Duncan's direction; scope, open ledger obligations and implementation hold
+  are unchanged.
